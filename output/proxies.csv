@@ -1,48 +1,33 @@
 proxy,proto,country,anonymity,latency_ms,speed_kbs,isp,score
-198.199.86.11:3128,http,US,elite,32,,"DigitalOcean, LLC",-4.68
-139.162.78.109:3128,http,JP,elite,491,,"Akamai Technologies, Inc.",-0.09
-197.164.101.11:1981,http,EG,transparent,465,,Link Egypt (Link.NET),4.65
-4.144.146.21:80,http,SG,anonymous,679,,Microsoft Corporation,4.79
-47.252.11.233:8443,http,US,elite,2017,,Alibaba Cloud LLC,15.17
-47.251.87.199:50,http,US,elite,2140,,Alibaba Cloud LLC,16.4
-47.251.87.199:8081,http,US,elite,2145,,Alibaba Cloud LLC,16.45
-47.251.74.38:199,http,US,elite,2151,,Alibaba Cloud LLC,16.51
-8.211.194.85:9999,http,GB,elite,2172,,"Alibaba (US) Technology Co., Ltd.",16.72
-8.209.96.245:1081,http,DE,elite,2198,,Alibaba.com Singapore E-Commerce Private,16.98
-8.209.96.245:193,http,DE,elite,2198,,Alibaba.com Singapore E-Commerce Private,16.98
-8.209.96.245:81,http,DE,elite,2200,,Alibaba.com Singapore E-Commerce Private,17.0
-8.221.138.111:8081,http,JP,elite,2331,,"Alibaba (US) Technology Co., Ltd.",18.31
-8.221.139.222:443,http,JP,elite,2335,,"Alibaba (US) Technology Co., Ltd.",18.35
-8.213.128.6:1081,http,KR,elite,2378,,"Alibaba (US) Technology Co., Ltd.",18.78
-8.213.128.6:5566,http,KR,elite,2378,,"Alibaba (US) Technology Co., Ltd.",18.78
-8.220.205.172:4002,http,KR,elite,2387,,"Alibaba (US) Technology Co., Ltd.",18.87
-8.212.168.170:1080,http,PH,elite,2441,,"Alibaba (US) Technology Co., Ltd.",19.41
-47.250.155.254:80,http,MY,elite,2464,,"Alibaba (US) Technology Co., Ltd.",19.64
-47.250.11.111:81,http,MY,elite,2464,,Alibaba Cloud LLC,19.64
-8.220.141.8:100,http,PH,elite,2473,,"Alibaba (US) Technology Co., Ltd.",19.73
-8.212.151.166:51,http,PH,elite,2474,,"Alibaba (US) Technology Co., Ltd.",19.74
-8.215.12.103:4153,http,ID,elite,2481,,Alibaba Cloud (Singapore) Private Limite,19.81
-47.116.210.163:8080,http,CN,elite,2482,,"Hangzhou Alibaba Advertising Co., Ltd.",19.82
-149.129.255.179:5000,http,ID,elite,2484,,Alibaba.com Singapore E-Commerce Private,19.84
-139.224.186.221:9999,http,CN,elite,2485,,Addresses CNNIC,19.85
-47.99.112.148:9098,http,CN,elite,2492,,Aliyun Computing Co,19.92
-8.213.195.191:312,http,TH,elite,2502,,Alibaba Cloud (Singapore) Private Limite,20.02
-47.104.198.111:8888,http,CN,elite,2505,,Hangzhou Alibaba Advertising Co,20.05
-47.119.22.92:9080,http,CN,elite,2507,,Addresses CNNIC,20.07
-8.148.23.202:80,http,CN,elite,2509,,"Hangzhou Alibaba Advertising Co., Ltd.",20.09
-39.102.211.162:20002,http,CN,elite,2515,,Hangzhou Alibaba Advertising Co,20.15
-47.119.19.221:80,http,CN,elite,2516,,Addresses CNNIC,20.16
-39.102.213.187:8888,http,CN,elite,2517,,Hangzhou Alibaba Advertising Co,20.17
-39.102.213.187:8085,http,CN,elite,2520,,Hangzhou Alibaba Advertising Co,20.2
-47.92.152.43:7890,http,CN,elite,2529,,Hangzhou Alibaba Advertising Co,20.29
-8.148.23.165:21025,http,CN,elite,2529,,"Hangzhou Alibaba Advertising Co., Ltd.",20.29
-39.102.209.128:13,http,CN,elite,2531,,Hangzhou Alibaba Advertising Co,20.31
-47.92.82.167:8443,http,CN,elite,2535,,Hangzhou Alibaba Advertising Co,20.35
-8.130.54.67:3128,http,CN,elite,2535,,"Hangzhou Alibaba Advertising Co., Ltd.",20.35
-47.92.194.235:9999,http,CN,elite,2548,,Hangzhou Alibaba Advertising Co,20.48
-8.137.13.191:9797,http,CN,elite,2550,,"Hangzhou Alibaba Advertising Co., Ltd.",20.5
-39.102.208.149:9999,http,CN,elite,2557,,Hangzhou Alibaba Advertising Co,20.57
-39.102.213.187:9098,http,CN,elite,2573,,Hangzhou Alibaba Advertising Co,20.73
-8.220.204.215:8086,http,KR,elite,2589,,"Alibaba (US) Technology Co., Ltd.",20.89
-180.181.215.232:3128,http,AU,transparent,2155,,Aussie Fibre Pty Ltd,21.55
-47.90.149.238:8085,http,US,elite,2660,,Alibaba.com LLC,21.6
+12.50.107.222:80,http,US,anonymous,186,,"AT&T Enterprises, LLC",-0.14
+222.83.110.83:7302,http,CN,elite,597,,Chinanet,0.97
+47.252.11.233:8081,http,US,elite,2066,,Alibaba Cloud LLC,15.66
+47.251.73.54:1080,http,US,elite,2077,,Alibaba Cloud LLC,15.77
+47.251.73.54:3129,http,US,elite,2078,,Alibaba Cloud LLC,15.78
+47.251.73.54:5060,http,US,elite,2081,,Alibaba Cloud LLC,15.81
+8.211.200.183:5060,http,GB,elite,2223,,"Alibaba (US) Technology Co., Ltd.",17.23
+8.211.42.167:544,http,DE,elite,2234,,"Alibaba (US) Technology Co., Ltd.",17.34
+8.211.49.86:10801,http,DE,elite,2242,,"Alibaba (US) Technology Co., Ltd.",17.42
+47.91.89.3:115,http,DE,elite,2252,,Alibaba.com LLC,17.52
+8.209.96.245:193,http,DE,elite,2254,,Alibaba.com Singapore E-Commerce Private,17.54
+8.221.141.88:3128,http,JP,elite,2276,,"Alibaba (US) Technology Co., Ltd.",17.76
+8.221.141.88:8061,http,JP,elite,2276,,"Alibaba (US) Technology Co., Ltd.",17.76
+47.74.46.81:6606,http,JP,elite,2279,,Alibaba Cloud LLC,17.79
+8.220.204.215:30001,http,KR,elite,2313,,"Alibaba (US) Technology Co., Ltd.",18.13
+8.213.134.213:202,http,KR,elite,2318,,"Alibaba (US) Technology Co., Ltd.",18.18
+8.220.204.92:12000,http,KR,elite,2319,,"Alibaba (US) Technology Co., Ltd.",18.19
+8.213.128.6:8090,http,KR,elite,2321,,"Alibaba (US) Technology Co., Ltd.",18.21
+8.220.204.92:80,http,KR,elite,2327,,"Alibaba (US) Technology Co., Ltd.",18.27
+47.91.115.179:9091,http,AE,elite,2365,,Alibaba Cloud LLC,18.65
+47.91.109.17:10,http,AE,elite,2379,,Alibaba Cloud LLC,18.79
+47.91.109.17:20000,http,AE,elite,2380,,Alibaba Cloud LLC,18.8
+8.212.165.164:5007,http,PH,elite,2391,,"Alibaba (US) Technology Co., Ltd.",18.91
+8.219.229.53:10000,http,SG,elite,2394,,"Alibaba (US) Technology Co., Ltd.",18.94
+8.219.229.53:1081,http,SG,elite,2397,,"Alibaba (US) Technology Co., Ltd.",18.97
+47.250.11.111:51,http,MY,elite,2410,,Alibaba Cloud LLC,19.1
+8.215.3.250:1081,http,ID,elite,2427,,Alibaba Cloud (Singapore) Private Limite,19.27
+39.102.209.121:10002,http,CN,elite,2453,,Hangzhou Alibaba Advertising Co,19.53
+8.213.197.208:8118,http,TH,elite,2457,,"Alibaba (US) Technology Co., Ltd.",19.57
+47.119.22.92:6379,http,CN,elite,2472,,Addresses CNNIC,19.72
+47.92.143.92:8008,http,CN,elite,2480,,Hangzhou Alibaba Advertising Co,19.8
+8.213.222.157:10000,http,TH,elite,2573,,"Alibaba (US) Technology Co., Ltd.",20.73
