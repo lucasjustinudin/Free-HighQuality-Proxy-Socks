@@ -1,362 +1,396 @@
 {
-  "updated_at": "2026-12-09T17:40:57.589494+00:00",
+  "updated_at": "2026-12-10T07:24:06.375711+00:00",
   "checked": 2000,
-  "alive": 34,
+  "alive": 37,
   "protocols": {
-    "http": 27
+    "http": 25
   },
-  "countries": 13,
-  "avg_latency_ms": 2264,
+  "countries": 12,
+  "avg_latency_ms": 2075,
   "avg_speed_kbs": 0,
   "proxies": [
     {
-      "proxy": "120.55.240.71:8647",
+      "proxy": "139.224.186.34:80",
       "proto": "http",
       "country": "CN",
       "anonymity": "elite",
-      "latency_ms": 957,
+      "latency_ms": 384,
       "speed_kbs": null,
-      "isp": "Hangzhou Alibaba Advertising Co",
-      "score": 4.57
+      "isp": "Addresses CNNIC",
+      "score": -1.16,
+      "source": "hunter"
     },
     {
-      "proxy": "148.222.136.64:999",
+      "proxy": "139.224.186.168:8080",
       "proto": "http",
-      "country": "DO",
-      "anonymity": "transparent",
-      "latency_ms": 1288,
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 397,
       "speed_kbs": null,
-      "isp": "BITNET DOMINICANA, S.R.L.",
-      "score": 12.88
+      "isp": "Addresses CNNIC",
+      "score": -1.03,
+      "source": "hunter"
     },
     {
-      "proxy": "47.251.73.54:888",
+      "proxy": "8.137.62.157:8080",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 433,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": -0.67,
+      "source": "hunter"
+    },
+    {
+      "proxy": "8.137.62.18:80",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 483,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": -0.17,
+      "source": "hunter"
+    },
+    {
+      "proxy": "161.35.70.249:3128",
+      "proto": "http",
+      "country": "DE",
+      "anonymity": "elite",
+      "latency_ms": 529,
+      "speed_kbs": null,
+      "isp": "DigitalOcean, LLC",
+      "score": 0.29
+    },
+    {
+      "proxy": "128.199.202.122:8080",
+      "proto": "http",
+      "country": "SG",
+      "anonymity": "elite",
+      "latency_ms": 574,
+      "speed_kbs": null,
+      "isp": "DigitalOcean, LLC",
+      "score": 0.74
+    },
+    {
+      "proxy": "77.38.244.214:80",
+      "proto": "http",
+      "country": "LV",
+      "anonymity": "elite",
+      "latency_ms": 595,
+      "speed_kbs": null,
+      "isp": "SIA \"BITE Latvija\"",
+      "score": 0.95
+    },
+    {
+      "proxy": "65.108.159.129:8081",
+      "proto": "http",
+      "country": "FI",
+      "anonymity": "elite",
+      "latency_ms": 761,
+      "speed_kbs": null,
+      "isp": "Hetzner Online GmbH",
+      "score": 2.61
+    },
+    {
+      "proxy": "47.254.36.213:8085",
       "proto": "http",
       "country": "US",
       "anonymity": "elite",
-      "latency_ms": 2149,
+      "latency_ms": 2059,
       "speed_kbs": null,
       "isp": "Alibaba Cloud LLC",
-      "score": 16.49
+      "score": 15.59
     },
     {
-      "proxy": "8.211.194.78:4002",
-      "proto": "http",
-      "country": "GB",
-      "anonymity": "elite",
-      "latency_ms": 2160,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 16.6
-    },
-    {
-      "proxy": "47.91.89.3:4000",
-      "proto": "http",
-      "country": "DE",
-      "anonymity": "elite",
-      "latency_ms": 2189,
-      "speed_kbs": null,
-      "isp": "Alibaba.com LLC",
-      "score": 16.89
-    },
-    {
-      "proxy": "8.211.42.167:80",
-      "proto": "http",
-      "country": "DE",
-      "anonymity": "elite",
-      "latency_ms": 2191,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 16.91,
-      "source": "hunter"
-    },
-    {
-      "proxy": "8.211.42.167:3128",
-      "proto": "http",
-      "country": "DE",
-      "anonymity": "elite",
-      "latency_ms": 2191,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 16.91,
-      "source": "hunter"
-    },
-    {
-      "proxy": "47.91.89.3:1000",
-      "proto": "http",
-      "country": "DE",
-      "anonymity": "elite",
-      "latency_ms": 2194,
-      "speed_kbs": null,
-      "isp": "Alibaba.com LLC",
-      "score": 16.94
-    },
-    {
-      "proxy": "8.211.42.167:8005",
-      "proto": "http",
-      "country": "DE",
-      "anonymity": "elite",
-      "latency_ms": 2195,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 16.95
-    },
-    {
-      "proxy": "123.253.136.159:1256",
-      "proto": "http",
-      "country": "PH",
-      "anonymity": "elite",
-      "latency_ms": 2199,
-      "speed_kbs": null,
-      "isp": "ComClark Network & Technology Corp",
-      "score": 16.99
-    },
-    {
-      "proxy": "8.221.138.111:3129",
+      "proxy": "47.74.46.81:8080",
       "proto": "http",
       "country": "JP",
       "anonymity": "elite",
-      "latency_ms": 2321,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.21
-    },
-    {
-      "proxy": "8.221.141.88:43",
-      "proto": "http",
-      "country": "JP",
-      "anonymity": "elite",
-      "latency_ms": 2325,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.25
-    },
-    {
-      "proxy": "8.221.141.88:80",
-      "proto": "http",
-      "country": "JP",
-      "anonymity": "elite",
-      "latency_ms": 2332,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.32,
-      "source": "hunter"
-    },
-    {
-      "proxy": "8.221.138.111:50609",
-      "proto": "http",
-      "country": "JP",
-      "anonymity": "elite",
-      "latency_ms": 2333,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.33
-    },
-    {
-      "proxy": "8.221.141.88:1080",
-      "proto": "http",
-      "country": "JP",
-      "anonymity": "elite",
-      "latency_ms": 2334,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.34,
-      "source": "hunter"
-    },
-    {
-      "proxy": "47.91.120.190:55443",
-      "proto": "http",
-      "country": "AE",
-      "anonymity": "elite",
-      "latency_ms": 2351,
+      "latency_ms": 2205,
       "speed_kbs": null,
       "isp": "Alibaba Cloud LLC",
-      "score": 18.51
+      "score": 17.05
     },
     {
-      "proxy": "47.91.121.127:8080",
-      "proto": "http",
-      "country": "AE",
-      "anonymity": "elite",
-      "latency_ms": 2351,
-      "speed_kbs": null,
-      "isp": "Alibaba Cloud LLC",
-      "score": 18.51
-    },
-    {
-      "proxy": "8.213.128.6:111",
+      "proxy": "8.220.204.215:8080",
       "proto": "http",
       "country": "KR",
       "anonymity": "elite",
-      "latency_ms": 2370,
+      "latency_ms": 2260,
       "speed_kbs": null,
       "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 18.7
+      "score": 17.6,
+      "source": "hunter"
     },
     {
-      "proxy": "47.238.60.156:9999",
+      "proxy": "8.220.204.215:1081",
       "proto": "http",
-      "country": "HK",
+      "country": "KR",
       "anonymity": "elite",
-      "latency_ms": 2400,
+      "latency_ms": 2267,
       "speed_kbs": null,
-      "isp": "Alibaba Cloud LLC",
-      "score": 19.0
+      "isp": "Alibaba (US) Technology Co., Ltd.",
+      "score": 17.67
     },
     {
-      "proxy": "47.238.60.156:31433",
+      "proxy": "8.220.204.215:80",
       "proto": "http",
-      "country": "HK",
+      "country": "KR",
       "anonymity": "elite",
-      "latency_ms": 2400,
+      "latency_ms": 2268,
       "speed_kbs": null,
-      "isp": "Alibaba Cloud LLC",
-      "score": 19.0
+      "isp": "Alibaba (US) Technology Co., Ltd.",
+      "score": 17.68,
+      "source": "hunter"
     },
     {
-      "proxy": "47.104.27.249:18080",
+      "proxy": "47.91.89.3:80",
       "proto": "http",
-      "country": "CN",
+      "country": "DE",
       "anonymity": "elite",
-      "latency_ms": 2417,
+      "latency_ms": 2305,
       "speed_kbs": null,
-      "isp": "Hangzhou Alibaba Advertising Co",
-      "score": 19.17
+      "isp": "Alibaba.com LLC",
+      "score": 18.05,
+      "source": "hunter"
     },
     {
-      "proxy": "8.212.168.170:8081",
+      "proxy": "8.211.42.167:1081",
+      "proto": "http",
+      "country": "DE",
+      "anonymity": "elite",
+      "latency_ms": 2308,
+      "speed_kbs": null,
+      "isp": "Alibaba (US) Technology Co., Ltd.",
+      "score": 18.08
+    },
+    {
+      "proxy": "47.91.89.3:8080",
+      "proto": "http",
+      "country": "DE",
+      "anonymity": "elite",
+      "latency_ms": 2313,
+      "speed_kbs": null,
+      "isp": "Alibaba.com LLC",
+      "score": 18.13,
+      "source": "hunter"
+    },
+    {
+      "proxy": "47.91.89.3:115",
+      "proto": "http",
+      "country": "DE",
+      "anonymity": "elite",
+      "latency_ms": 2319,
+      "speed_kbs": null,
+      "isp": "Alibaba.com LLC",
+      "score": 18.19
+    },
+    {
+      "proxy": "8.220.141.8:89",
       "proto": "http",
       "country": "PH",
       "anonymity": "elite",
-      "latency_ms": 2426,
+      "latency_ms": 2319,
       "speed_kbs": null,
       "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.26
+      "score": 18.19
     },
     {
-      "proxy": "8.212.151.166:8080",
-      "proto": "http",
-      "country": "PH",
-      "anonymity": "elite",
-      "latency_ms": 2431,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.31
-    },
-    {
-      "proxy": "8.212.165.164:5007",
-      "proto": "http",
-      "country": "PH",
-      "anonymity": "elite",
-      "latency_ms": 2434,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.34
-    },
-    {
-      "proxy": "8.220.136.174:20000",
-      "proto": "http",
-      "country": "PH",
-      "anonymity": "elite",
-      "latency_ms": 2436,
-      "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.36
-    },
-    {
-      "proxy": "47.92.82.167:8080",
-      "proto": "http",
-      "country": "CN",
-      "anonymity": "elite",
-      "latency_ms": 2445,
-      "speed_kbs": null,
-      "isp": "Hangzhou Alibaba Advertising Co",
-      "score": 19.45
-    },
-    {
-      "proxy": "8.219.229.53:80",
+      "proxy": "47.237.2.245:808",
       "proto": "http",
       "country": "SG",
       "anonymity": "elite",
-      "latency_ms": 2446,
+      "latency_ms": 2329,
       "speed_kbs": null,
       "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.46,
-      "source": "hunter"
+      "score": 18.29
     },
     {
-      "proxy": "8.219.229.53:8080",
+      "proxy": "47.250.51.110:808",
       "proto": "http",
-      "country": "SG",
+      "country": "MY",
       "anonymity": "elite",
-      "latency_ms": 2448,
+      "latency_ms": 2335,
       "speed_kbs": null,
-      "isp": "Alibaba (US) Technology Co., Ltd.",
-      "score": 19.48,
-      "source": "hunter"
+      "isp": "Alibaba Cloud LLC",
+      "score": 18.35
     },
     {
-      "proxy": "149.129.226.9:80",
-      "proto": "http",
-      "country": "ID",
-      "anonymity": "elite",
-      "latency_ms": 2470,
-      "speed_kbs": null,
-      "isp": "Alibaba.com Singapore E-Commerce Private",
-      "score": 19.7,
-      "source": "hunter"
-    },
-    {
-      "proxy": "139.224.195.153:88",
+      "proxy": "139.224.186.221:8080",
       "proto": "http",
       "country": "CN",
       "anonymity": "elite",
-      "latency_ms": 2471,
+      "latency_ms": 2365,
       "speed_kbs": null,
       "isp": "Addresses CNNIC",
-      "score": 19.71
-    },
-    {
-      "proxy": "149.129.226.9:8080",
-      "proto": "http",
-      "country": "ID",
-      "anonymity": "elite",
-      "latency_ms": 2474,
-      "speed_kbs": null,
-      "isp": "Alibaba.com Singapore E-Commerce Private",
-      "score": 19.74,
+      "score": 18.65,
       "source": "hunter"
     },
     {
-      "proxy": "149.129.226.9:4002",
-      "proto": "http",
-      "country": "ID",
-      "anonymity": "elite",
-      "latency_ms": 2476,
-      "speed_kbs": null,
-      "isp": "Alibaba.com Singapore E-Commerce Private",
-      "score": 19.76
-    },
-    {
-      "proxy": "39.100.88.89:8080",
+      "proxy": "139.224.186.221:80",
       "proto": "http",
       "country": "CN",
       "anonymity": "elite",
-      "latency_ms": 2476,
+      "latency_ms": 2367,
       "speed_kbs": null,
-      "isp": "Hangzhou Alibaba Advertising Co",
-      "score": 19.76
+      "isp": "Addresses CNNIC",
+      "score": 18.67,
+      "source": "hunter"
     },
     {
-      "proxy": "8.213.195.191:202",
+      "proxy": "47.119.20.8:3128",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2382,
+      "speed_kbs": null,
+      "isp": "Addresses CNNIC",
+      "score": 18.82
+    },
+    {
+      "proxy": "8.213.195.191:8999",
       "proto": "http",
       "country": "TH",
       "anonymity": "elite",
-      "latency_ms": 2498,
+      "latency_ms": 2386,
       "speed_kbs": null,
       "isp": "Alibaba Cloud (Singapore) Private Limite",
-      "score": 19.98
+      "score": 18.86
+    },
+    {
+      "proxy": "8.213.197.208:443",
+      "proto": "http",
+      "country": "TH",
+      "anonymity": "elite",
+      "latency_ms": 2386,
+      "speed_kbs": null,
+      "isp": "Alibaba (US) Technology Co., Ltd.",
+      "score": 18.86
+    },
+    {
+      "proxy": "101.132.248.7:20",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2392,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co",
+      "score": 18.92
+    },
+    {
+      "proxy": "47.119.20.8:1111",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2392,
+      "speed_kbs": null,
+      "isp": "Addresses CNNIC",
+      "score": 18.92
+    },
+    {
+      "proxy": "139.224.186.221:59394",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2398,
+      "speed_kbs": null,
+      "isp": "Addresses CNNIC",
+      "score": 18.98
+    },
+    {
+      "proxy": "47.119.22.156:10000",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2398,
+      "speed_kbs": null,
+      "isp": "Addresses CNNIC",
+      "score": 18.98
+    },
+    {
+      "proxy": "8.130.90.177:7890",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2403,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": 19.03
+    },
+    {
+      "proxy": "39.102.213.213:8089",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2404,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co",
+      "score": 19.04
+    },
+    {
+      "proxy": "47.92.152.43:80",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2410,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co",
+      "score": 19.1
+    },
+    {
+      "proxy": "8.130.74.114:8099",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2411,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": 19.11
+    },
+    {
+      "proxy": "8.137.62.53:8080",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2418,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": 19.18,
+      "source": "hunter"
+    },
+    {
+      "proxy": "8.137.62.53:80",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2424,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": 19.24,
+      "source": "hunter"
+    },
+    {
+      "proxy": "47.91.120.190:9098",
+      "proto": "http",
+      "country": "AE",
+      "anonymity": "elite",
+      "latency_ms": 2460,
+      "speed_kbs": null,
+      "isp": "Alibaba Cloud LLC",
+      "score": 19.6
+    },
+    {
+      "proxy": "8.137.62.53:8085",
+      "proto": "http",
+      "country": "CN",
+      "anonymity": "elite",
+      "latency_ms": 2462,
+      "speed_kbs": null,
+      "isp": "Hangzhou Alibaba Advertising Co., Ltd.",
+      "score": 19.62
     }
   ],
-  "hunter_found": 8
+  "hunter_found": 16
 }
