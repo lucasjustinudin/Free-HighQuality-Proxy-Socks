@@ -1,38 +1,32 @@
 proxy,proto,country,anonymity,latency_ms,speed_kbs,isp,score
-78.14.19.3:35355,http,MX,elite,110,,"Amazon.com, Inc.",-3.9
-18.222.231.188:100,http,US,elite,112,,"Amazon.com, Inc.",-3.88
-43.198.78.37:19513,http,HK,elite,291,,"Amazon.com, Inc.",-2.09
-145.220.227.18:1080,http,NL,elite,481,,SURFnet III d,-0.19
-124.163.236.54:7302,http,CN,elite,498,,CNC Group CHINA169 Shan1xi Province Netw,-0.02
-13.208.246.143:9712,http,JP,elite,564,,Amazon Technologies Inc.,0.64
-47.129.105.10:31664,http,SG,elite,800,,Amazon Technologies Inc,3.0
-39.106.170.168:8080,http,CN,elite,931,,Hangzhou Alibaba Advertising Co,4.31
-185.76.242.207:80,http,RU,elite,1055,,Global Internet Solutions LLC,5.55
-47.251.87.199:8123,http,US,elite,2047,,Alibaba Cloud LLC,15.47
-47.252.11.233:8181,http,US,elite,2184,,Alibaba Cloud LLC,16.84
-47.252.18.37:8000,http,US,elite,2204,,Alibaba Cloud LLC,17.04
-8.220.141.8:9090,http,PH,elite,2309,,"Alibaba (US) Technology Co., Ltd.",18.09
-8.211.42.167:8008,http,DE,elite,2318,,"Alibaba (US) Technology Co., Ltd.",18.18
-8.213.134.213:111,http,KR,elite,2338,,"Alibaba (US) Technology Co., Ltd.",18.38
-8.212.165.164:1111,http,PH,elite,2355,,"Alibaba (US) Technology Co., Ltd.",18.55
-39.102.213.187:8080,http,CN,elite,2356,,Hangzhou Alibaba Advertising Co,18.56
-8.212.168.170:8082,http,PH,elite,2356,,"Alibaba (US) Technology Co., Ltd.",18.56
-39.102.210.176:8080,http,CN,elite,2357,,Hangzhou Alibaba Advertising Co,18.57
-47.106.75.125:2000,http,CN,elite,2359,,Hangzhou Alibaba Advertising Co,18.59
-47.107.142.198:8081,http,CN,elite,2360,,Hangzhou Alibaba Advertising Co,18.6
-8.146.200.53:8081,http,CN,elite,2370,,"Hangzhou Alibaba Advertising Co., Ltd.",18.7
-39.104.23.154:1212,http,CN,elite,2375,,Hangzhou Alibaba Advertising Co,18.75
-149.129.226.9:6379,http,ID,elite,2383,,Alibaba.com Singapore E-Commerce Private,18.83
-47.250.155.254:10004,http,MY,elite,2390,,"Alibaba (US) Technology Co., Ltd.",18.9
-47.237.107.41:443,http,SG,elite,2402,,"Alibaba (US) Technology Co., Ltd.",19.02
-8.213.197.208:18080,http,TH,elite,2411,,"Alibaba (US) Technology Co., Ltd.",19.11
-8.148.24.225:8443,http,CN,elite,2433,,"Hangzhou Alibaba Advertising Co., Ltd.",19.33
-39.102.213.187:1080,http,CN,elite,2448,,Hangzhou Alibaba Advertising Co,19.48
-39.104.23.154:8888,http,CN,elite,2464,,Hangzhou Alibaba Advertising Co,19.64
-8.130.36.163:8081,http,CN,elite,2475,,"Hangzhou Alibaba Advertising Co., Ltd.",19.75
-47.104.27.165:80,http,CN,elite,2479,,Hangzhou Alibaba Advertising Co,19.79
-120.26.52.35:20000,http,CN,elite,2494,,"Hangzhou Alibaba Advertising Co., Ltd.",19.94
-47.91.121.127:81,http,AE,elite,2507,,Alibaba Cloud LLC,20.07
-47.91.121.127:8123,http,AE,elite,2525,,Alibaba Cloud LLC,20.25
-47.91.121.127:20000,http,AE,elite,2529,,Alibaba Cloud LLC,20.29
-157.15.40.253:7777,http,ID,anonymous,2959,,PT Trisari Data Indonusa,27.59
+18.224.94.46:21582,http,US,elite,103,,"Amazon.com, Inc.",-3.97
+51.16.4.39:15252,http,IL,elite,264,,"Amazon.com, Inc.",-2.36
+51.16.4.39:22510,http,IL,elite,268,,"Amazon.com, Inc.",-2.32
+51.16.4.39:53299,http,IL,elite,269,,"Amazon.com, Inc.",-2.31
+51.16.4.39:38591,http,IL,elite,278,,"Amazon.com, Inc.",-2.22
+87.226.22.225:80,http,LV,elite,466,,Interneta Pasaule SIA,-0.34
+13.245.161.189:5874,http,ZA,elite,670,,"Amazon.com, Inc.",1.7
+196.1.97.198:80,http,SN,elite,880,,Universite Cheikh Anta DIOP de DAKAR,3.8
+13.239.253.213:6364,http,AU,elite,923,,Amazon Technologies Inc.,4.23
+47.251.87.74:10001,http,US,elite,2136,,Alibaba Cloud LLC,16.36
+8.211.200.183:5060,http,GB,elite,2163,,"Alibaba (US) Technology Co., Ltd.",16.63
+18.231.126.121:42828,http,BR,elite,2302,,Amazon Technologies Inc.,18.02
+8.221.141.88:5060,http,JP,elite,2321,,"Alibaba (US) Technology Co., Ltd.",18.21
+47.91.29.151:41,http,JP,elite,2323,,Alibaba.com LLC,18.23
+47.91.115.179:1025,http,AE,elite,2351,,Alibaba Cloud LLC,18.51
+8.213.134.213:3129,http,KR,elite,2375,,"Alibaba (US) Technology Co., Ltd.",18.75
+8.212.151.166:4100,http,PH,elite,2428,,"Alibaba (US) Technology Co., Ltd.",19.28
+8.212.168.170:808,http,PH,elite,2460,,"Alibaba (US) Technology Co., Ltd.",19.6
+149.129.226.9:1081,http,ID,elite,2472,,Alibaba.com Singapore E-Commerce Private,19.72
+8.220.136.174:20000,http,PH,elite,2472,,"Alibaba (US) Technology Co., Ltd.",19.72
+149.129.226.9:8080,http,ID,elite,2477,,Alibaba.com Singapore E-Commerce Private,19.77
+8.213.215.187:143,http,TH,elite,2496,,"Alibaba (US) Technology Co., Ltd.",19.96
+8.213.197.208:8000,http,TH,elite,2497,,"Alibaba (US) Technology Co., Ltd.",19.97
+8.213.222.157:8119,http,TH,elite,2499,,"Alibaba (US) Technology Co., Ltd.",19.99
+8.138.133.207:9098,http,CN,elite,2502,,"Hangzhou Alibaba Advertising Co., Ltd.",20.02
+47.106.216.202:3129,http,CN,elite,2506,,Hangzhou Alibaba Advertising Co,20.06
+8.213.222.157:31433,http,TH,elite,2506,,"Alibaba (US) Technology Co., Ltd.",20.06
+8.213.215.187:6666,http,TH,elite,2511,,"Alibaba (US) Technology Co., Ltd.",20.11
+39.104.59.56:8082,http,CN,elite,2527,,Hangzhou Alibaba Advertising Co,20.27
+47.92.82.167:1234,http,CN,elite,2528,,Hangzhou Alibaba Advertising Co,20.28
+103.189.63.149:56457,http,ID,transparent,2380,,PT Blip Integrator Provider,23.8
