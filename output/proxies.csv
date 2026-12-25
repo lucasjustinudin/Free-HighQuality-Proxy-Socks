@@ -1,28 +1,27 @@
 proxy,proto,country,anonymity,latency_ms,speed_kbs,isp,score
-18.222.231.188:32620,http,US,elite,138,,"Amazon.com, Inc.",-3.62
-139.196.46.164:8888,http,CN,transparent,817,,Hangzhou Alibaba Advertising Co,8.17
-35.43.85.195:6443,http,ES,elite,1537,,"Amazon.com, Inc.",10.37
-35.43.85.195:7072,http,ES,elite,1540,,"Amazon.com, Inc.",10.4
-35.43.85.195:59800,http,ES,elite,1545,,"Amazon.com, Inc.",10.45
-221.217.55.3:9000,http,CN,transparent,1524,,China Unicom Beijing Province Network,15.24
-47.251.87.74:3128,http,US,elite,2057,,Alibaba Cloud LLC,15.57
-8.213.128.6:11000,http,KR,elite,2246,,"Alibaba (US) Technology Co., Ltd.",17.46
-47.238.128.246:8004,http,HK,elite,2283,,Alibaba Cloud LLC,17.83
-8.211.194.85:3128,http,GB,elite,2289,,"Alibaba (US) Technology Co., Ltd.",17.89
-39.102.211.64:6379,http,CN,elite,2302,,Hangzhou Alibaba Advertising Co,18.02
-39.102.214.199:8443,http,CN,elite,2302,,Hangzhou Alibaba Advertising Co,18.02
-8.211.51.115:1036,http,DE,elite,2306,,"Alibaba (US) Technology Co., Ltd.",18.06
-8.211.49.86:8888,http,DE,elite,2310,,"Alibaba (US) Technology Co., Ltd.",18.1
-39.102.213.3:8333,http,CN,elite,2311,,Hangzhou Alibaba Advertising Co,18.11
-47.92.143.92:1337,http,CN,elite,2311,,Hangzhou Alibaba Advertising Co,18.11
-8.211.51.115:8081,http,DE,elite,2311,,"Alibaba (US) Technology Co., Ltd.",18.11
-39.102.210.176:8008,http,CN,elite,2314,,Hangzhou Alibaba Advertising Co,18.14
-39.104.23.154:80,http,CN,elite,2322,,Hangzhou Alibaba Advertising Co,18.22
-47.237.107.41:2000,http,SG,elite,2329,,"Alibaba (US) Technology Co., Ltd.",18.29
-8.215.12.103:1080,http,ID,elite,2349,,Alibaba Cloud (Singapore) Private Limite,18.49
-149.129.255.179:2020,http,ID,elite,2352,,Alibaba.com Singapore E-Commerce Private,18.52
-39.102.213.187:1081,http,CN,elite,2357,,Hangzhou Alibaba Advertising Co,18.57
-39.104.57.33:1080,http,CN,elite,2363,,Hangzhou Alibaba Advertising Co,18.63
-8.148.22.214:443,http,CN,elite,2397,,"Hangzhou Alibaba Advertising Co., Ltd.",18.97
-13.233.172.115:31803,http,IN,elite,2590,,Amazon Technologies Inc.,20.9
-45.167.126.43:999,http,CO,transparent,2281,,Sepcom Comunicaciones SAS,22.81
+2.27.154.28:8888,http,??,elite,337,,,-1.63
+15.232.45.244:59667,http,??,elite,423,,,-0.77
+18.144.86.139:43014,http,??,elite,487,,,-0.13
+13.203.208.22:51423,http,??,elite,514,,,0.14
+13.203.208.22:36157,http,??,elite,544,,,0.44
+18.231.126.121:6826,http,??,elite,1277,,,7.77
+34.229.190.39:46952,http,??,elite,1479,,,9.79
+16.18.22.211:43123,http,??,elite,1966,,,14.66
+18.61.230.250:54625,http,??,elite,2153,,,16.53
+8.213.128.6:4145,http,??,elite,2243,,,17.43
+8.213.128.6:87,http,??,elite,2281,,,17.81
+8.213.128.6:90,http,??,elite,2289,,,17.89
+8.220.136.174:8888,http,??,elite,2308,,,18.08
+8.220.136.174:20002,http,??,elite,2310,,,18.1
+47.91.89.3:20,http,??,elite,2320,,,18.2
+47.121.182.88:1110,http,??,elite,2341,,,18.41
+39.102.210.222:9999,http,??,elite,2369,,,18.69
+8.130.74.114:6379,http,??,elite,2373,,,18.73
+39.104.59.56:1080,http,??,elite,2387,,,18.87
+39.102.213.187:3128,http,??,elite,2397,,,18.97
+47.92.143.92:8443,http,??,elite,2405,,,19.05
+149.129.255.179:6666,http,??,elite,2423,,,19.23
+103.238.232.98:8080,http,??,transparent,1947,,,19.47
+18.163.182.106:21128,http,??,elite,2662,,,21.62
+52.214.92.206:50678,http,??,elite,2918,,,24.18
+165.101.42.97:8080,http,??,transparent,2918,,,29.18
