@@ -1,38 +1,36 @@
 proxy,proto,country,anonymity,latency_ms,speed_kbs,isp,score
-34.83.88.197:80,http,US,elite,150,,Google LLC,-3.5
-16.174.124.173:20861,http,CA,elite,294,,"Amazon.com, Inc.",-2.06
-16.174.124.173:44021,http,CA,elite,384,,"Amazon.com, Inc.",-1.16
-43.216.197.62:4875,http,MY,elite,493,,"Amazon.com, Inc.",-0.07
-116.203.139.209:4145,http,DE,elite,638,,Hetzner Online GmbH,1.38
-5.200.72.62:3128,http,IR,transparent,787,,Bahar Samaneh Shargh,7.87
-113.192.48.82:8080,http,ID,transparent,1121,,PT.Global Media Data Prima,11.21
-47.89.159.212:93,http,US,elite,2084,,Alibaba.com LLC,15.84
-47.90.149.238:8081,http,US,elite,2084,,Alibaba.com LLC,15.84
-3.26.199.107:6338,http,AU,elite,2096,,Amazon Technologies Inc.,15.96
-8.211.42.167:8005,http,DE,elite,2238,,"Alibaba (US) Technology Co., Ltd.",17.38
-8.221.139.222:8008,http,JP,elite,2261,,"Alibaba (US) Technology Co., Ltd.",17.61
-8.221.141.88:4145,http,JP,elite,2264,,"Alibaba (US) Technology Co., Ltd.",17.64
-8.213.128.6:8083,http,KR,elite,2305,,"Alibaba (US) Technology Co., Ltd.",18.05
-8.213.128.6:5566,http,KR,elite,2306,,"Alibaba (US) Technology Co., Ltd.",18.06
-8.213.156.191:194,http,KR,elite,2307,,"Alibaba (US) Technology Co., Ltd.",18.07
-47.238.130.212:8081,http,HK,elite,2360,,Alibaba Cloud LLC,18.6
-47.238.134.126:9098,http,HK,elite,2362,,Alibaba Cloud LLC,18.62
-8.212.168.170:8123,http,PH,elite,2388,,"Alibaba (US) Technology Co., Ltd.",18.88
-8.220.136.174:8084,http,PH,elite,2401,,"Alibaba (US) Technology Co., Ltd.",19.01
-47.250.177.202:8118,http,MY,elite,2411,,"Alibaba (US) Technology Co., Ltd.",19.11
-47.116.181.146:9443,http,CN,elite,2413,,"Hangzhou Alibaba Advertising Co., Ltd.",19.13
-106.14.91.83:9095,http,CN,elite,2414,,Hangzhou Alibaba Advertising Co,19.14
-149.129.226.9:3128,http,ID,elite,2417,,Alibaba.com Singapore E-Commerce Private,19.17
-8.215.15.163:5060,http,ID,elite,2424,,"Alibaba (US) Technology Co., Ltd.",19.24
-8.215.3.250:5060,http,ID,elite,2426,,Alibaba Cloud (Singapore) Private Limite,19.26
-8.212.151.166:10243,http,PH,elite,2430,,"Alibaba (US) Technology Co., Ltd.",19.3
-39.102.208.189:8090,http,CN,elite,2447,,Hangzhou Alibaba Advertising Co,19.47
-103.251.232.40:8090,http,BD,transparent,1950,,Virtual American Companies (BD) Limited,19.5
-8.146.200.53:6666,http,CN,elite,2459,,"Hangzhou Alibaba Advertising Co., Ltd.",19.59
-39.102.214.152:3128,http,CN,elite,2460,,Hangzhou Alibaba Advertising Co,19.6
-8.148.23.165:21025,http,CN,elite,2464,,"Hangzhou Alibaba Advertising Co., Ltd.",19.64
-39.104.69.76:8008,http,CN,elite,2470,,Hangzhou Alibaba Advertising Co,19.7
-110.238.113.119:9991,http,TH,elite,2475,,Huawei International Pte. LTD,19.75
-8.137.38.48:8888,http,CN,elite,2481,,"Hangzhou Alibaba Advertising Co., Ltd.",19.81
-47.109.83.196:45554,http,CN,elite,2485,,Hangzhou Alibaba Advertising Co,19.85
-177.234.211.194:999,http,EC,transparent,2300,,VUELATECHNOLOGY,23.0
+15.223.187.219:35332,http,??,elite,153,,,-3.47
+13.239.253.213:27463,http,??,elite,319,,,-1.81
+63.180.203.233:44758,http,??,elite,321,,,-1.79
+43.216.197.62:50637,http,??,elite,356,,,-1.44
+43.216.197.62:47154,http,??,elite,358,,,-1.42
+43.216.197.62:23773,http,??,elite,360,,,-1.4
+16.51.5.77:3128,http,??,elite,408,,,-0.92
+43.202.114.177:14226,http,??,elite,1257,,,7.57
+43.202.114.177:16180,http,??,elite,1265,,,7.65
+116.80.43.197:6000,http,??,transparent,1482,,,14.82
+47.252.11.233:3129,http,??,elite,2205,,,17.05
+47.91.29.151:8443,http,??,elite,2257,,,17.57
+8.212.165.164:5060,http,??,elite,2309,,,18.09
+8.220.141.8:10000,http,??,elite,2310,,,18.1
+8.211.51.115:1036,http,??,elite,2326,,,18.26
+8.211.195.139:888,http,??,elite,2329,,,18.29
+8.211.194.85:9080,http,??,elite,2330,,,18.3
+8.211.195.173:6666,http,??,elite,2334,,,18.34
+8.211.195.173:9797,http,??,elite,2340,,,18.4
+8.220.204.92:90,http,??,elite,2345,,,18.45
+47.237.92.86:8080,http,??,elite,2357,,,18.57
+47.237.2.245:8083,http,??,elite,2358,,,18.58
+39.102.208.189:8080,http,??,elite,2361,,,18.61
+47.250.159.65:1081,http,??,elite,2372,,,18.72
+121.43.109.88:3128,http,??,elite,2381,,,18.81
+47.112.15.44:999,http,??,elite,2388,,,18.88
+47.121.182.88:8443,http,??,elite,2396,,,18.96
+8.138.133.207:8081,http,??,elite,2429,,,19.29
+190.211.249.224:999,http,??,transparent,1947,,,19.47
+47.104.27.249:80,http,??,elite,2485,,,19.85
+121.43.109.88:8008,http,??,elite,2492,,,19.92
+47.91.121.127:8080,http,??,elite,2510,,,20.1
+47.91.115.179:8118,http,??,elite,2527,,,20.27
+52.214.92.206:9898,http,??,elite,2837,,,23.37
+52.214.92.206:7079,http,??,elite,2840,,,23.4
