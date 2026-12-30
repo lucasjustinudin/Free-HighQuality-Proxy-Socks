@@ -1,41 +1,30 @@
 proxy,proto,country,anonymity,latency_ms,speed_kbs,isp,score
-52.195.147.51:37716,http,??,elite,207,,,-2.93
-43.213.79.120:8543,http,??,elite,319,,,-1.81
-13.239.253.213:1052,http,??,elite,439,,,-0.61
-63.180.203.233:44278,http,??,elite,619,,,1.19
-63.180.203.233:42887,http,??,elite,624,,,1.24
-63.180.203.233:19304,http,??,elite,631,,,1.31
-63.180.203.233:50896,http,??,elite,809,,,3.09
-15.232.45.244:14430,http,??,elite,1261,,,7.61
-40.192.70.191:44755,http,??,elite,1367,,,8.67
-40.192.70.191:29986,http,??,elite,1372,,,8.72
-40.192.70.191:12136,http,??,elite,1373,,,8.73
-47.251.73.54:92,http,??,elite,2047,,,15.47
-103.179.181.253:8080,http,??,elite,2050,,,15.5
-45.190.78.66:999,http,??,transparent,1684,,,16.84
-41.33.89.100:1981,http,??,transparent,1730,,,17.3
-8.220.204.215:9200,http,??,elite,2246,,,17.46
-8.213.128.6:9991,http,??,elite,2250,,,17.5
-8.213.128.6:1234,http,??,elite,2252,,,17.52
-8.221.138.111:9080,http,??,elite,2254,,,17.54
-8.211.195.173:8081,http,??,elite,2327,,,18.27
-8.210.17.35:119,http,??,elite,2337,,,18.37
-47.238.134.126:8084,http,??,elite,2341,,,18.41
-15.217.107.97:56777,http,??,elite,2350,,,18.5
-47.238.128.246:3129,http,??,elite,2358,,,18.58
-15.217.107.97:41857,http,??,elite,2359,,,18.59
-15.217.107.97:3810,http,??,elite,2360,,,18.6
-47.250.11.111:161,http,??,elite,2364,,,18.64
-15.217.107.97:18186,http,??,elite,2365,,,18.65
-8.130.36.163:8889,http,??,elite,2376,,,18.76
-8.130.90.177:7890,http,??,elite,2384,,,18.84
-47.99.112.148:8800,http,??,elite,2385,,,18.85
-8.215.3.250:9797,http,??,elite,2395,,,18.95
-18.157.159.247:30008,http,??,elite,2398,,,18.98
-47.92.82.167:18080,http,??,elite,2406,,,19.06
-106.14.91.83:8443,http,??,elite,2412,,,19.12
-47.250.177.202:8008,http,??,elite,2412,,,19.12
-120.26.52.35:8090,http,??,elite,2417,,,19.17
-103.151.20.131:80,http,??,elite,2436,,,19.36
-8.148.22.214:2000,http,??,elite,2460,,,19.6
-113.192.48.159:8080,http,??,transparent,2153,,,21.53
+209.97.150.167:3128,http,US,elite,37,,"DigitalOcean, LLC",-4.63
+54.198.140.56:32944,http,US,elite,229,,"Amazon.com, Inc.",-2.71
+162.240.19.30:80,http,US,elite,344,,Unified Layer,-1.56
+18.163.182.106:18452,http,HK,elite,407,,Amazon Technologies Inc.,-0.93
+95.66.138.21:8880,http,RU,elite,604,,"Limited Liability Company ""Infocentre""",1.04
+51.85.44.162:50079,http,IL,elite,1413,,"Amazon.com, Inc.",9.13
+51.85.44.162:39965,http,IL,elite,1421,,"Amazon.com, Inc.",9.21
+51.85.44.162:39255,http,IL,elite,1422,,"Amazon.com, Inc.",9.22
+51.85.44.162:3512,http,IL,elite,1424,,"Amazon.com, Inc.",9.24
+51.85.44.162:14166,http,IL,elite,1427,,"Amazon.com, Inc.",9.27
+51.85.44.162:24950,http,IL,elite,1428,,"Amazon.com, Inc.",9.28
+47.90.167.27:60000,http,US,elite,2009,,Alibaba.com LLC,15.09
+47.251.73.54:111,http,US,elite,2129,,Alibaba Cloud LLC,16.29
+47.91.120.190:9091,http,AE,elite,2332,,Alibaba Cloud LLC,18.32
+8.213.128.6:10001,http,KR,elite,2361,,"Alibaba (US) Technology Co., Ltd.",18.61
+8.213.128.6:7657,http,KR,elite,2362,,"Alibaba (US) Technology Co., Ltd.",18.62
+47.237.107.41:9090,http,SG,elite,2458,,"Alibaba (US) Technology Co., Ltd.",19.58
+8.215.3.250:1081,http,ID,elite,2469,,Alibaba Cloud (Singapore) Private Limite,19.69
+47.116.181.146:6379,http,CN,elite,2472,,"Hangzhou Alibaba Advertising Co., Ltd.",19.72
+8.213.215.187:143,http,TH,elite,2487,,"Alibaba (US) Technology Co., Ltd.",19.87
+8.213.215.187:3128,http,TH,elite,2489,,"Alibaba (US) Technology Co., Ltd.",19.89
+47.116.210.163:80,http,CN,elite,2490,,"Hangzhou Alibaba Advertising Co., Ltd.",19.9
+47.107.142.198:2000,http,CN,elite,2492,,Hangzhou Alibaba Advertising Co,19.92
+47.112.15.44:8080,http,CN,elite,2496,,Addresses CNNIC,19.96
+8.213.215.187:30000,http,TH,elite,2497,,"Alibaba (US) Technology Co., Ltd.",19.97
+47.121.182.36:8081,http,CN,elite,2514,,"Hangzhou Alibaba Advertising Co., Ltd.",20.14
+39.102.208.236:3128,http,CN,elite,2524,,Hangzhou Alibaba Advertising Co,20.24
+39.104.59.56:8081,http,CN,elite,2527,,Hangzhou Alibaba Advertising Co,20.27
+202.61.110.162:8082,http,PH,transparent,2256,,Medrozo IT Solutions,22.56
